@@ -1,0 +1,155 @@
+
+        :root {
+            --ink: #202020;
+            --accent: #b0177c;
+            --law: #d0476b;
+            --paper: #eef0e3;
+        }
+
+        body {
+            background: #f6f6f6;
+            font-family: "Times New Roman", Times, serif;
+            padding: 16px;
+        }
+
+        
+        .certificate {
+    max-width: 880px;
+    margin: auto;
+    background: var(--paper);
+    color: var(--ink);
+    padding: 22px 24px 28px;
+    border: 1px solid #c8c8c8;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, .06);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Watermark */
+.certificate::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%; /* adjust size as needed */
+    height: 70%;
+    background: url('kepa.png') no-repeat center center;
+    background-size: contain;
+    opacity: 0.1; /* watermark opacity */
+    z-index: 0;
+}
+
+/* Keep text above watermark */
+.certificate > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+        /* Header */
+        .crest {
+            width: 150px;
+            height: auto;
+        }
+
+        .round-logo {
+            width: 100px;
+            height: auto;
+        }
+
+        .head-title {
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            font-weight: 700;
+            font-size: clamp(16px, 2.2vw, 22px);
+            line-height: 1.2;
+        }
+
+        .head-sub {
+            font-size: clamp(11px, 1.6vw, 13.5px);
+            margin-top: 2px;
+        }
+
+        .lawbar {
+            color: var(--law);
+            font-weight: 700;
+            text-transform: uppercase;
+            text-align: center;         
+            font-size: clamp(11px, 1.7vw, 18.5px);
+        }
+
+        .cert-no {
+            font-size: 12.5px;
+            text-align: right;
+            margin-top: 6px;
+        }
+
+        /* Title */
+        .title {
+            color: var(--accent);
+            font-weight: 700;
+            text-align: center;
+            font-size: clamp(20px, 3.2vw, 35px);
+        }
+
+        .italic-red {
+            text-align: center;
+            color: #c63948;
+            font-style: italic;
+            font-weight: 700;
+            margin-top: 6px;
+            padding-bottom: 30px;
+            font-size: clamp(14px, 2.4vw, 25px);
+        }
+
+        /* Small text */
+        .center {
+            text-align: center;
+        }
+
+        .small {
+            font-size: clamp(12px, 1.9vw, 14px);
+            margin-bottom: 2px;
+        }
+
+        /* reduced bottom margin */
+
+        /* Reduce spacing before HR */
+        hr {
+            margin-top: 2px;
+            margin-bottom: 6px;
+        }
+
+        /* Underlined blanks and underlined date parts */
+        .u {
+            display: inline-block;
+            min-width: 46px;
+            border-bottom: 1px solid var(--ink);
+            line-height: 1;
+            text-align: center;
+            padding: 0 4px 2px;
+            margin: 0 2px;
+        }
+
+        .u-long {
+            display: inline-block;
+            border-bottom: 1px solid var(--ink);
+            padding: 0 8px 2px;
+            min-width: 210px;
+            text-align: center;
+            padding-top: 20px;
+        }
+
+        /* Signature lines */
+        .sig-line {
+            border-bottom: 1px solid var(--ink);
+            height: 0;
+            margin-top: 34px;
+            margin-bottom: 6px;
+        }
+
+        .sig-label {
+            font-weight: 700;
+            font-size: 14px;
+        }
